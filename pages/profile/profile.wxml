@@ -1,0 +1,80 @@
+<view class="container">
+  <view class="header">
+    <text class="greeting">你好，{{name}}</text>
+    <text class="header-sub">完善你的个人信息</text>
+  </view>
+
+  <view class="form-section">
+    <!-- 性别 -->
+    <view class="form-item">
+      <text class="label">性别</text>
+      <view class="gender-group">
+        <view
+          class="gender-option {{gender === '男' ? 'selected' : ''}}"
+          bindtap="onGenderTap"
+          data-value="男"
+        >
+          <text class="gender-icon">👨</text>
+          <text class="gender-text">男</text>
+        </view>
+        <view
+          class="gender-option {{gender === '女' ? 'selected' : ''}}"
+          bindtap="onGenderTap"
+          data-value="女"
+        >
+          <text class="gender-icon">👩</text>
+          <text class="gender-text">女</text>
+        </view>
+      </view>
+    </view>
+
+    <!-- 年龄 -->
+    <view class="form-item">
+      <text class="label">年龄</text>
+      <view class="input-wrapper">
+        <input
+          class="form-input"
+          type="number"
+          placeholder="请输入你的年龄"
+          placeholder-class="placeholder"
+          value="{{age}}"
+          bindinput="onAgeInput"
+          maxlength="3"
+        />
+      </view>
+    </view>
+
+    <!-- 星座 -->
+    <view class="form-item">
+      <text class="label">星座</text>
+      <picker bindchange="onZodiacChange" value="{{zodiacIndex}}" range="{{zodiacList}}">
+        <view class="picker-wrapper">
+          <text class="picker-text {{zodiacIndex >= 0 ? '' : 'placeholder'}}">
+            {{zodiacIndex >= 0 ? zodiacList[zodiacIndex] : '请选择你的星座'}}
+          </text>
+          <text class="arrow">▼</text>
+        </view>
+      </picker>
+    </view>
+
+    <!-- 职业 -->
+    <view class="form-item">
+      <text class="label">当前职业</text>
+      <view class="input-wrapper">
+        <input
+          class="form-input"
+          type="text"
+          placeholder="请输入你的职业"
+          placeholder-class="placeholder"
+          value="{{occupation}}"
+          bindinput="onOccupationInput"
+          maxlength="30"
+        />
+      </view>
+    </view>
+  </view>
+
+  <button class="confirm-btn {{isFormValid ? 'active' : 'disabled'}}" bindtap="onConfirm">
+    查看我的职业命运
+  </button>
+</view>

@@ -1,0 +1,250 @@
+.container {
+  padding: 40rpx;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #6C5CE7 0%, #A29BFE 30%, #F8F9FA 60%);
+}
+
+.result-card {
+  background: #FFFFFF;
+  border-radius: 32rpx;
+  padding: 50rpx 40rpx;
+  margin-bottom: 40rpx;
+  box-shadow: 0 16rpx 48rpx rgba(108, 92, 231, 0.15);
+}
+
+.card-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 30rpx;
+}
+
+.result-avatar {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 50%;
+  margin-bottom: 16rpx;
+  border: 4rpx solid #6C5CE7;
+}
+
+.card-emoji {
+  font-size: 80rpx;
+  margin-bottom: 16rpx;
+}
+
+.card-title {
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #2D3436;
+}
+
+.divider {
+  height: 2rpx;
+  background: linear-gradient(90deg, transparent, #DFE6E9, transparent);
+  margin: 24rpx 0;
+}
+
+.career-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 24rpx;
+}
+
+.career-label {
+  font-size: 24rpx;
+  color: #636E72;
+  margin-bottom: 12rpx;
+  letter-spacing: 4rpx;
+}
+
+.career-name {
+  font-size: 48rpx;
+  font-weight: 800;
+  color: #6C5CE7;
+  letter-spacing: 6rpx;
+}
+
+.desc-section {
+  background: rgba(108, 92, 231, 0.04);
+  border-radius: 20rpx;
+  padding: 30rpx;
+  margin-bottom: 30rpx;
+}
+
+.desc-text {
+  font-size: 28rpx;
+  color: #636E72;
+  line-height: 1.8;
+}
+
+.info-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+  justify-content: center;
+}
+
+.tag {
+  display: flex;
+  align-items: center;
+  background: #F8F9FA;
+  border-radius: 32rpx;
+  padding: 12rpx 24rpx;
+}
+
+.tag-label {
+  font-size: 22rpx;
+  color: #B2BEC3;
+  margin-right: 8rpx;
+}
+
+.tag-value {
+  font-size: 24rpx;
+  color: #2D3436;
+  font-weight: 500;
+}
+
+.qrcode-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #FFFFFF;
+  border-radius: 32rpx;
+  padding: 40rpx;
+  margin-bottom: 40rpx;
+  box-shadow: 0 8rpx 32rpx rgba(0, 0, 0, 0.06);
+}
+
+.qrcode-title {
+  font-size: 26rpx;
+  color: #636E72;
+  margin-bottom: 30rpx;
+}
+
+.qrcode-wrapper {
+  width: 200px;
+  height: 200px;
+  border-radius: 16rpx;
+  overflow: hidden;
+  margin-bottom: 20rpx;
+}
+
+.qrcode-canvas {
+  width: 200px;
+  height: 200px;
+}
+
+.qrcode-hint {
+  font-size: 22rpx;
+  color: #B2BEC3;
+}
+
+.share-btn {
+  width: 100%;
+  height: 96rpx;
+  border-radius: 48rpx;
+  font-size: 34rpx;
+  font-weight: 600;
+  background: #6C5CE7;
+  color: #FFFFFF;
+  letter-spacing: 4rpx;
+  border: none;
+  box-shadow: 0 8rpx 24rpx rgba(108, 92, 231, 0.4);
+  margin-bottom: 20rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.restart-btn {
+  width: 100%;
+  height: 96rpx;
+  border-radius: 48rpx;
+  font-size: 30rpx;
+  font-weight: 500;
+  background: transparent;
+  color: #636E72;
+  border: 2rpx solid #DFE6E9;
+  letter-spacing: 2rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 详细分析入口 */
+.analysis-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #FFFFFF;
+  border-radius: 24rpx;
+  padding: 32rpx 36rpx;
+  margin-bottom: 40rpx;
+  box-shadow: 0 8rpx 32rpx rgba(108, 92, 231, 0.1);
+  border: 2rpx solid rgba(108, 92, 231, 0.15);
+}
+
+.analysis-left {
+  display: flex;
+  align-items: center;
+}
+
+.analysis-icon {
+  font-size: 52rpx;
+  margin-right: 24rpx;
+}
+
+.analysis-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.analysis-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #2D3436;
+  margin-bottom: 6rpx;
+}
+
+.analysis-sub {
+  font-size: 24rpx;
+  color: #6C5CE7;
+  font-weight: 500;
+}
+
+.analysis-arrow {
+  font-size: 44rpx;
+  color: #B2BEC3;
+  font-weight: 300;
+}
+
+/* 详细分析内容 */
+.detail-card {
+  background: #FFFFFF;
+  border-radius: 24rpx;
+  padding: 40rpx;
+  margin-bottom: 40rpx;
+  box-shadow: 0 8rpx 32rpx rgba(108, 92, 231, 0.1);
+  border-left: 8rpx solid #6C5CE7;
+}
+
+.detail-header {
+  margin-bottom: 24rpx;
+}
+
+.detail-title {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #6C5CE7;
+}
+
+.detail-body {
+  padding: 0;
+}
+
+.detail-text {
+  font-size: 28rpx;
+  color: #636E72;
+  line-height: 2;
+}

@@ -1,0 +1,78 @@
+<view class="container">
+  <view class="result-card">
+    <view class="card-header">
+      <image wx:if="{{avatarUrl}}" class="result-avatar" src="{{avatarUrl}}" mode="aspectFill"></image>
+      <text wx:else class="card-emoji">{{resultEmoji}}</text>
+      <text class="card-title">{{name}} 的职业命运</text>
+    </view>
+
+    <view class="divider"></view>
+
+    <view class="career-section">
+      <text class="career-label">命定职业</text>
+      <text class="career-name">{{careerName}}</text>
+    </view>
+
+    <view class="desc-section">
+      <text class="desc-text">{{careerDesc}}</text>
+    </view>
+
+    <view class="info-tags">
+      <view class="tag">
+        <text class="tag-label">性别</text>
+        <text class="tag-value">{{gender}}</text>
+      </view>
+      <view class="tag">
+        <text class="tag-label">年龄</text>
+        <text class="tag-value">{{age}}</text>
+      </view>
+      <view class="tag">
+        <text class="tag-label">星座</text>
+        <text class="tag-value">{{zodiac}}</text>
+      </view>
+      <view class="tag">
+        <text class="tag-label">现职</text>
+        <text class="tag-value">{{occupation}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 详细分析入口 -->
+  <view class="analysis-card" bindtap="onViewAnalysis">
+    <view class="analysis-left">
+      <text class="analysis-icon">🔍</text>
+      <view class="analysis-info">
+        <text class="analysis-title">查看详细分析</text>
+        <text class="analysis-sub" wx:if="{{freeCount > 0}}">你有 {{freeCount}} 次免费机会</text>
+        <text class="analysis-sub" wx:else>¥0.50 / 次</text>
+      </view>
+    </view>
+    <text class="analysis-arrow">›</text>
+  </view>
+
+  <!-- 详细分析内容（付费/免费解锁后显示） -->
+  <view class="detail-card" wx:if="{{showDetail}}">
+    <view class="detail-header">
+      <text class="detail-title">深度职业分析报告</text>
+    </view>
+    <view class="detail-body">
+      <text class="detail-text">{{detailAnalysis}}</text>
+    </view>
+  </view>
+
+  <view class="qrcode-section">
+    <text class="qrcode-title">分享给朋友，一起探索职业命运</text>
+    <view class="qrcode-wrapper">
+      <canvas canvas-id="qrcode" class="qrcode-canvas"></canvas>
+    </view>
+    <text class="qrcode-hint">长按二维码分享</text>
+  </view>
+
+  <button class="share-btn" open-type="share">
+    分享给好友
+  </button>
+
+  <button class="restart-btn" bindtap="onRestart">
+    重新测试
+  </button>
+</view>

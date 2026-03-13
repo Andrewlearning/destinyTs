@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "target": "ES2017",
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "declaration": true,
+    "noImplicitAny": true,
+    "noImplicitThis": true,
+    "strictNullChecks": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "outDir": "./miniprogram_dist",
+    "rootDir": ".",
+    "typeRoots": ["./typings", "./node_modules/@types", "./node_modules"],
+    "lib": ["ES2017"],
+    "types": ["miniprogram-api-typings"]
+  },
+  "include": [
+    "./**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "miniprogram_dist"
+  ]
+}
